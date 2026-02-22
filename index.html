@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aziz ur Rehman | Creative Portfolio</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #3b82f6;
+            --accent: #6366f1;
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        header {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 1.2rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .logo { font-size: 1.5rem; font-weight: 800; background: linear-gradient(to right, #3b82f6, #6366f1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dim);
+            margin-left: 25px;
+            transition: 0.3s;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        nav a:hover { color: var(--primary); }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+        }
+
+        .hero h1 { font-size: 4rem; margin-bottom: 10px; }
+        .hero p { color: var(--text-dim); font-size: 1.2rem; max-width: 600px; }
+
+        /* Common Section Styling */
+        section { padding: 100px 8%; }
+        h2 { font-size: 2.5rem; margin-bottom: 50px; text-align: center; position: relative; }
+        h2::after { content: ''; display: block; width: 50px; height: 4px; background: var(--primary); margin: 10px auto; border-radius: 2px; }
+
+        /* Projects Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.4s, box-shadow 0.4s;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+            border-color: var(--primary);
+        }
+
+        .card-img {
+            width: 100%;
+            height: 200px;
+            background: #334155;
+            object-fit: cover;
+        }
+
+        .card-content { padding: 20px; }
+
+        /* Video Section */
+        .video-container {
+            width: 100%;
+            border-radius: 12px;
+            background: #000;
+            aspect-ratio: 16/9;
+            margin-bottom: 15px;
+        }
+
+        /* Contact Form */
+        .contact-box {
+            max-width: 700px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            background: #0f172a;
+            border: 1px solid #334155;
+            color: white;
+            border-radius: 8px;
+        }
+
+        button {
+            background: var(--primary);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover { background: var(--accent); transform: scale(1.05); }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">AZIZ UR REHMAN</div>
+        <nav>
+            <a href="#about">Home</a>
+            <a href="#projects">Work</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Hire Me</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="about">
+        <div data-aos="zoom-in">
+            <h1>Creative Developer & Designer</h1>
+            <p>Crafting high-end logos, social media experiences, and clean software solutions.</p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 data-aos="fade-up">Featured Projects</h2>
+        <div class="grid">
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://via.placeholder.com/400x250" class="card-img" alt="Logo Design">
+                <div class="card-content">
+                    <h3>Pixora Brand Identity</h3>
+                    <p style="color: var(--text-dim)">A complete visual overhaul including logo, stationery, and social assets.</p>
+                </div>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="200">
+                <img src="https://via.placeholder.com/400x250" class="card-img" alt="Python App">
+                <div class="card-content">
+                    <h3>Smart Currency Converter</h3>
+                    <p style="color: var(--text-dim)">Python-based desktop utility with real-time API integration.</p>
+                </div>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="300">
+                <img src="https://via.placeholder.com/400x250" class="card-img" alt="Dog Training Brand">
+                <div class="card-content">
+                    <h3>K9 Training Social Media</h3>
+                    <p style="color: var(--text-dim)">2 years of consistent social media management and poster design.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" style="background: #0a0f1d;">
+        <h2 data-aos="fade-up">Client Reviews</h2>
+        <div class="grid">
+            <div class="card" data-aos="flip-left">
+                <div class="video-container">
+                    <video width="100%" height="100%" controls poster="https://via.placeholder.com/400x225?text=Client+Review+1">
+                        <source src="video1.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="card-content">
+                    <h4>John Doe</h4>
+                    <p style="font-size: 0.8rem; color: var(--primary);">CEO, TechFlow</p>
+                </div>
+            </div>
+            <div class="card" data-aos="flip-left" data-aos-delay="200">
+                <div class="video-container">
+                    <video width="100%" height="100%" controls poster="https://via.placeholder.com/400x225?text=Client+Review+2">
+                        <source src="video2.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="card-content">
+                    <h4>Sarah Smith</h4>
+                    <p style="font-size: 0.8rem; color: var(--primary);">Marketing Lead</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 data-aos="fade-up">Let's Work Together</h2>
+        <div class="contact-box" data-aos="zoom-in-up">
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Tell me about your project..."></textarea>
+                <button type="submit">SEND MESSAGE</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 50px; color: var(--text-dim); border-top: 1px solid rgba(255,255,255,0.05);">
+        <p>&copy; 2026 Aziz ur Rehman | Faisalabad, PK</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 200
+        });
+    </script>
+</body>
+</html>
